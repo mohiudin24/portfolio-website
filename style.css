@@ -1,4 +1,4 @@
-/* Portfolio Website - Ghulam Mohiuddin
+/* Portfolio Website - Ghulam Mohiuddin, v2
    Dark cyber theme. No frameworks, just plain CSS.
    Colours are defined once at the top, so they are easy to change. */
 
@@ -10,7 +10,9 @@
   --muted: #9aa7bd;
   --accent: #00d4ff;
   --accent-dark: #0099cc;
+  --accent-soft: rgba(0, 212, 255, 0.12);
   --border: #24344d;
+  --green: #2ee6a8;
 }
 
 * {
@@ -25,8 +27,9 @@ html {
 
 body {
   background: var(--bg);
+  background-image: radial-gradient(600px 300px at 80% -10%, rgba(0, 212, 255, 0.12), transparent 60%);
   color: var(--text);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, Helvetica, sans-serif;
   line-height: 1.6;
 }
 
@@ -39,13 +42,24 @@ a:hover {
   text-decoration: underline;
 }
 
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 /* --- Navigation --- */
 .header {
   position: sticky;
   top: 0;
   background: rgba(10, 15, 30, 0.95);
+  backdrop-filter: blur(6px);
   border-bottom: 1px solid var(--border);
   z-index: 10;
+  transition: box-shadow 0.2s ease;
+}
+
+.header.scrolled {
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
 }
 
 .nav {
@@ -59,7 +73,7 @@ a:hover {
 
 .logo {
   font-size: 1.5rem;
-  font-weight: bold;
+  font-weight: 800;
   color: var(--text);
 }
 
@@ -75,6 +89,10 @@ a:hover {
 
 .nav-links a {
   color: var(--text);
+}
+
+.nav-links a.active {
+  color: var(--accent);
 }
 
 .menu-btn {
@@ -95,25 +113,45 @@ a:hover {
   padding: 4rem 1rem 3rem;
 }
 
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #001018;
+  background: linear-gradient(135deg, var(--accent), var(--green));
+  margin-bottom: 1rem;
+  box-shadow: 0 8px 24px rgba(0, 212, 255, 0.25);
+}
+
 .hero-tag {
   color: var(--accent);
-  font-weight: bold;
+  font-weight: 700;
 }
 
 .hero h1 {
-  font-size: 2.5rem;
+  font-size: 2.8rem;
+  line-height: 1.1;
   margin: 0.25rem 0;
+  background: linear-gradient(90deg, #fff, var(--accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .hero h2 {
   font-size: 1.3rem;
   color: var(--muted);
-  font-weight: normal;
+  font-weight: 600;
   margin-bottom: 1rem;
 }
 
 .hero-text {
-  max-width: 620px;
+  max-width: 640px;
   color: var(--muted);
 }
 
@@ -127,8 +165,13 @@ a:hover {
 .btn {
   display: inline-block;
   padding: 0.7rem 1.4rem;
-  border-radius: 6px;
-  font-weight: bold;
+  border-radius: 999px;
+  font-weight: 700;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
 }
 
 .btn-primary {
@@ -157,6 +200,41 @@ a:hover {
   color: var(--muted);
 }
 
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  margin-right: 0.4rem;
+}
+
+.stats {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.stat {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.9rem 1.2rem;
+  min-width: 140px;
+}
+
+.stat strong {
+  display: block;
+  font-size: 1.6rem;
+  color: var(--accent);
+}
+
+.stat span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 /* --- Sections --- */
 .section {
   max-width: 1000px;
@@ -180,6 +258,33 @@ a:hover {
   color: var(--muted);
 }
 
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+.badges {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.badge {
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
 /* --- Skills and projects grids --- */
 .skills-grid,
 .projects-grid {
@@ -193,8 +298,15 @@ a:hover {
 .project-card {
   background: var(--card);
   border: 1px solid var(--border);
-  border-radius: 8px;
+  border-radius: 12px;
   padding: 1.2rem;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.skill-card:hover,
+.project-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
 }
 
 .skill-card h3,
@@ -207,15 +319,56 @@ a:hover {
   color: var(--muted);
 }
 
+.skill-bar {
+  height: 8px;
+  background: var(--bg-light);
+  border-radius: 999px;
+  margin-top: 1rem;
+  overflow: hidden;
+}
+
+.skill-bar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--green));
+  border-radius: 999px;
+}
+
+.skill-level {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
+.project-label {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.7rem;
+}
+
 .project-tags {
   font-size: 0.9rem;
   color: var(--muted);
 }
 
-/* --- Experience --- */
+.coming-soon {
+  font-size: 0.9rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* --- Experience and education --- */
 .job {
   background: var(--bg-light);
   border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
   border-radius: 8px;
   padding: 1.2rem;
   margin-bottom: 1rem;
@@ -235,6 +388,7 @@ a:hover {
 .contact-list {
   list-style: none;
   margin-top: 1rem;
+  margin-bottom: 1.5rem;
 }
 
 .contact-list li {
@@ -249,7 +403,12 @@ a:hover {
   font-size: 0.9rem;
 }
 
-/* --- Mobile: stack the nav, shrink the hero title --- */
+.back-top {
+  display: inline-block;
+  margin-top: 0.8rem;
+}
+
+/* --- Mobile --- */
 @media (max-width: 640px) {
   .menu-btn {
     display: block;
@@ -272,10 +431,14 @@ a:hover {
   }
 
   .hero h1 {
-    font-size: 2rem;
+    font-size: 2.1rem;
   }
 
   .hero {
     padding-top: 2.5rem;
+  }
+
+  .stat {
+    flex: 1 1 40%;
   }
 }

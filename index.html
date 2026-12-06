@@ -3,93 +3,173 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio of Ghulam Mohiuddin, BSc Cybersecurity student at Asia Pacific University, Malaysia.">
-  <title>Ghulam Mohiuddin | Cybersecurity Student</title>
+  <meta name="description" content="Personal portfolio of Ghulam Mohiuddin, BSc Cybersecurity and Digital Forensics student at Asia Pacific University, Malaysia.">
+  <title>Ghulam Mohiuddin | Cybersecurity &amp; Digital Forensics Student</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="header">
+  <header class="header" id="header">
     <nav class="nav">
       <a href="#home" class="logo">GM<span>.</span></a>
-      <button class="menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
       <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
+
   <main>
     <section id="home" class="hero">
-      <p class="hero-tag">Hello, I'm</p>
-      <h1>Ghulam Mohiuddin</h1>
-      <h2>Cybersecurity &amp; Digital Forensics Student</h2>
-      <p class="hero-text">BSc (Hons) Computer Science student at Asia Pacific University, Malaysia. I like learning by building small, practical tools in Python, networking and digital forensics.</p>
-      <div class="hero-buttons">
-        <a href="#projects" class="btn btn-primary">View my projects</a>
-        <a href="#contact" class="btn btn-outline">Get in touch</a>
+      <div class="hero-inner">
+        <div class="avatar" aria-hidden="true">GM</div>
+        <p class="hero-tag">Hello, I'm</p>
+        <h1>Ghulam Mohiuddin</h1>
+        <h2>Cybersecurity &amp; Digital Forensics Student</h2>
+        <p class="hero-text">BSc (Hons) Computer Science student at Asia Pacific University, Malaysia. I like learning by building small, practical tools in Python, networking, web development and digital forensics.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View my projects</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
+          <a href="https://github.com/mohiudin24" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+        </div>
+        <p class="hero-note"><span class="dot"></span> Open to cybersecurity, IT support and digital forensics internships in Malaysia.</p>
+        <div class="stats">
+          <div class="stat"><strong>4</strong><span>Projects built</span></div>
+          <div class="stat"><strong>3</strong><span>Languages spoken</span></div>
+          <div class="stat"><strong>4</strong><span>GitHub repos</span></div>
+        </div>
       </div>
-      <p class="hero-note">Open to cybersecurity, IT support and digital forensics internships in Malaysia.</p>
     </section>
-    <section id="about" class="section">
+
+    <section id="about" class="section reveal">
       <h2>About</h2>
       <p>I'm a BSc (Hons) Computer Science student at Asia Pacific University, specialising in Cybersecurity and Digital Forensics.</p>
       <p>I founded SPUTNIK, an AI WhatsApp assistant that replies to customer enquiries instantly and books appointments for dental and aesthetic clinics, and property viewings for real estate agencies in Seri Kembangan, Cyberjaya and Shah Alam.</p>
-      <p>Alongside that, I'm building hands-on skills in networking, Python and digital forensics, and working on small practical projects to build up my portfolio.</p>
-      <p><strong>Languages:</strong> English | Arabic | Urdu</p>
+      <p>Alongside that, I'm building hands-on skills in networking, Python, web development and digital forensics, and working on small practical projects to build up my portfolio.</p>
+      <div class="badges">
+        <span class="badge">English</span>
+        <span class="badge">Arabic</span>
+        <span class="badge">Urdu</span>
+        <span class="badge">Kuala Lumpur, Malaysia</span>
+      </div>
     </section>
-    <section id="skills" class="section">
+
+    <section id="skills" class="section reveal">
       <h2>Skills</h2>
+      <p class="section-intro">What I'm learning now, and what I use in my projects.</p>
       <div class="skills-grid">
         <div class="skill-card">
           <h3>Cybersecurity &amp; Networking</h3>
-          <ul><li>Networking fundamentals (OSI, TCP/IP)</li><li>Subnetting / VLSM</li><li>Cisco CLI basics</li><li>Digital forensics concepts</li></ul>
+          <ul>
+            <li>Networking fundamentals (OSI, TCP/IP)</li>
+            <li>Subnetting / VLSM</li>
+            <li>Cisco CLI basics</li>
+            <li>Digital forensics concepts</li>
+          </ul>
+          <div class="skill-bar"><span style="width: 75%"></span></div>
+          <p class="skill-level">Learning and building with it</p>
         </div>
         <div class="skill-card">
           <h3>Programming &amp; Web</h3>
-          <ul><li>Python</li><li>HTML &amp; CSS</li><li>JavaScript</li><li>C++</li></ul>
+          <ul>
+            <li>Python</li>
+            <li>HTML &amp; CSS</li>
+            <li>JavaScript</li>
+            <li>C++</li>
+          </ul>
+          <div class="skill-bar"><span style="width: 70%"></span></div>
+          <p class="skill-level">My main tools right now</p>
         </div>
         <div class="skill-card">
           <h3>Tools &amp; Workplace</h3>
-          <ul><li>Microsoft Office</li><li>WhatsApp Business &amp; automation</li><li>Customer service</li><li>Teamwork &amp; problem solving</li></ul>
+          <ul>
+            <li>Microsoft Office</li>
+            <li>WhatsApp Business &amp; automation</li>
+            <li>Customer service</li>
+            <li>Teamwork &amp; problem solving</li>
+          </ul>
+          <div class="skill-bar"><span style="width: 85%"></span></div>
+          <p class="skill-level">Used in real work with customers</p>
         </div>
       </div>
     </section>
-    <section id="projects" class="section">
+
+    <section id="projects" class="section reveal">
       <h2>Projects</h2>
-      <p class="section-intro">Small, beginner-friendly projects I built and can explain. Each one uses only Python basics and the standard library.</p>
+      <p class="section-intro">Small, beginner-friendly projects I built and can explain. Each one uses only first-year basics.</p>
       <div class="projects-grid">
         <article class="project-card">
+          <span class="project-label">Python</span>
           <h3>Password Strength Checker</h3>
           <p>Scores a password from 0 to 100 based on length, character variety and common-password checks, and explains how to improve it. The password is never saved or sent anywhere.</p>
           <p class="project-tags">Python &middot; Authentication &middot; Beginner</p>
           <a href="https://github.com/mohiudin24/password-strength-checker" target="_blank" rel="noopener">View on GitHub &rarr;</a>
         </article>
         <article class="project-card">
+          <span class="project-label">Python</span>
           <h3>File Integrity Checker</h3>
           <p>Creates a SHA-256 baseline of a folder, then checks later if files were changed, deleted or added. A first-year digital forensics project.</p>
           <p class="project-tags">Python &middot; SHA-256 &middot; Digital Forensics</p>
           <a href="https://github.com/mohiudin24/file-integrity-checker" target="_blank" rel="noopener">View on GitHub &rarr;</a>
         </article>
+        <article class="project-card">
+          <span class="project-label">Web</span>
+          <h3>Networking Flashcards &amp; Quiz</h3>
+          <p>12 flashcards and an 8-question quiz on OSI, TCP/IP, ports and subnetting, with instant feedback. Built to help me revise networking, in plain HTML, CSS and JavaScript.</p>
+          <p class="project-tags">HTML &middot; CSS &middot; JavaScript</p>
+          <a href="https://github.com/mohiudin24/networking-flashcards-quiz" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </article>
+        <article class="project-card">
+          <span class="project-label">Python</span>
+          <h3>Port Scanner</h3>
+          <p>A TCP port scanner in Python that checks open ports, identifies the likely service, and tries banner grabbing. Uses threading to scan fast. Built and tested on localhost only.</p>
+          <p class="project-tags">Python &middot; Networking &middot; Sockets</p>
+          <span class="coming-soon">GitHub repo coming soon</span>
+        </article>
       </div>
-      <p class="section-intro">More projects coming soon, including a Python port scanner and a networking flashcards and quiz app.</p>
     </section>
-    <section id="experience" class="section">
+
+    <section id="experience" class="section reveal">
       <h2>Experience</h2>
+      <div class="timeline">
+        <article class="job">
+          <h3>Founder &amp; Operator &mdash; SPUTNIK</h3>
+          <p class="job-meta">2026 &ndash; Present &middot; Malaysia</p>
+          <ul>
+            <li>Building an AI WhatsApp assistant that replies instantly and books appointments and property viewings.</li>
+            <li>Running client outreach, discovery calls and onboarding for clinics and real estate agencies.</li>
+            <li>Handling live customer conversations and bookings, focused on fast response times.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <h3>Cashier &mdash; Pablo Lounge Restaurant</h3>
+          <p class="job-meta">2024 &middot; Kuwait</p>
+          <ul>
+            <li>Managed the cash register and customer service during peak hours.</li>
+            <li>Resolved customer queries on the spot and worked closely with the team at busy times.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="section reveal">
+      <h2>Education</h2>
       <article class="job">
-        <h3>Founder &amp; Operator &mdash; SPUTNIK</h3>
-        <p class="job-meta">2026 &ndash; Present &middot; Malaysia</p>
-        <ul><li>Building an AI WhatsApp assistant that replies instantly and books appointments and property viewings.</li><li>Running client outreach, discovery calls and onboarding for clinics and real estate agencies.</li><li>Handling live customer conversations and bookings, focused on fast response times.</li></ul>
+        <h3>BSc (Hons) Computer Science (Cybersecurity) with specialism in Digital Forensics</h3>
+        <p class="job-meta">Asia Pacific University (APU), Malaysia</p>
+        <p>Relevant coursework: Networking, Cybersecurity Principles, Digital Forensics, Programming.</p>
       </article>
       <article class="job">
-        <h3>Cashier &mdash; Pablo Lounge Restaurant</h3>
-        <p class="job-meta">2024 &middot; Kuwait</p>
-        <ul><li>Managed the cash register and customer service during peak hours.</li><li>Resolved customer queries on the spot and worked closely with the team at busy times.</li></ul>
+        <h3>Higher Secondary School Certificate</h3>
+        <p class="job-meta">Gulf Pakistan English School, Kuwait</p>
       </article>
     </section>
-    <section id="contact" class="section">
+
+    <section id="contact" class="section reveal">
       <h2>Contact</h2>
       <p>I'm open to cybersecurity, IT support and digital forensics internships and part-time roles in Malaysia.</p>
       <ul class="contact-list">
@@ -98,10 +178,13 @@
         <li><strong>GitHub:</strong> <a href="https://github.com/mohiudin24" target="_blank" rel="noopener">github.com/mohiudin24</a></li>
         <li><strong>Location:</strong> Kuala Lumpur, Malaysia</li>
       </ul>
+      <a href="mailto:mohiudin442@gmail.com" class="btn btn-primary">Email me</a>
     </section>
   </main>
+
   <footer class="footer">
     <p>&copy; <span id="year">2026</span> Ghulam Mohiuddin. Built with HTML, CSS and JavaScript.</p>
+    <a href="#home" class="back-top">Back to top &uarr;</a>
   </footer>
   <script src="script.js"></script>
 </body>
