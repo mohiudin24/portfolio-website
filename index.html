@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Personal portfolio of Ghulam Mohiuddin, BSc Cybersecurity and Digital Forensics student at Asia Pacific University, Malaysia.">
   <title>Ghulam Mohiuddin | Cybersecurity &amp; Digital Forensics</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,7 +17,7 @@
 
   <header class="header" id="header">
     <nav class="nav">
-      <a href="#home" class="logo">GM<span>.</span></a>
+      <a href="#home" class="logo" aria-label="Home"><img src="logo.svg" alt="Ghulam Mohiuddin logo" class="logo-img"></a>
       <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
       <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
@@ -32,12 +33,13 @@
   <main>
     <section id="home" class="hero">
       <div class="hero-inner">
-        <div class="cube-scene" aria-hidden="true">
+        <img src="logo.svg" alt="Ghulam Mohiuddin logo" class="hero-logo">
+      <div class="cube-scene" aria-hidden="true">
           <div class="cube">
-            <div class="cube-face front">GM</div>
-            <div class="cube-face back">GM</div>
-            <div class="cube-face right">&lt;/&gt;</div>
-            <div class="cube-face left">{ }</div>
+            <div class="cube-face front">&lt;/&gt;</div>
+            <div class="cube-face back">{ }</div>
+            <div class="cube-face right">&#128272;</div>
+            <div class="cube-face left">&#9889;</div>
             <div class="cube-face top">01</div>
             <div class="cube-face bottom">10</div>
           </div>
@@ -159,7 +161,7 @@
       <div class="timeline">
         <article class="job tilt">
           <h3>Founder &amp; Operator &mdash; SPUTNIK</h3>
-          <p class="job-meta">2026 &ndash; Present &middot; Malaysia</p>
+          <p class="job-meta">2026 &ndash; Present</p>
           <ul>
             <li>Building an AI WhatsApp assistant that replies instantly and books appointments and property viewings.</li>
             <li>Running client outreach, discovery calls and onboarding for clinics and real estate agencies.</li>
@@ -206,8 +208,16 @@
   </main>
 
   <footer class="footer">
-    <p>&copy; <span id="year">2026</span> Ghulam Mohiuddin. Built with HTML, CSS and JavaScript. No photo, just code.</p>
-    <a href="#home" class="back-top">Back to top &uarr;</a>
+    <img src="logo.svg" alt="Ghulam Mohiuddin logo" class="footer-logo">
+    <p class="footer-name">Ghulam Mohiuddin</p>
+    <p class="footer-tag">Cybersecurity &amp; Digital Forensics &middot; Kuala Lumpur, Malaysia</p>
+    <div class="footer-links">
+      <a href="https://github.com/mohiudin24" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/mohiuddin24/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:mohiudin442@gmail.com">Email</a>
+      <a href="#home">Back to top &uarr;</a>
+    </div>
+    <p class="footer-copy">&copy; <span id="year">2026</span> Ghulam Mohiuddin. Designed and built with care.</p>
   </footer>
   <script src="script.js"></script>
 </body>

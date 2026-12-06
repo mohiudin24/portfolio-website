@@ -4,7 +4,15 @@ A single-page personal portfolio website for Ghulam Mohiuddin, BSc (Hons) Comput
 
 **Built by:** Ghulam Mohiuddin
 
-**Level:** First-year beginner to intermediate. HTML, CSS and JavaScript only, no frameworks, no backend, no database, no photo used.
+**Level:** First-year beginner to intermediate. HTML, CSS and JavaScript only, no frameworks, no backend, no database. No photo is used, the site uses a custom SVG logo instead.
+
+## What is new in v4 - Logo Edition
+
+- A custom logo was made as `logo.svg`: a gradient shield in cyan, purple and pink, with a circuit-style M mark inside, on a dark circle. No photo is used anywhere.
+- The logo is used in the navigation bar, in the hero with a floating glow animation, as the browser favicon, and in the footer.
+- The footer was rebuilt: logo, name, tagline, GitHub / LinkedIn / Email / Back to top links, and a short copyright line. The old "Built with HTML, CSS and JavaScript. No photo, just code." line was removed.
+- SPUTNIK in Experience no longer lists a location, so it does not say Malaysia there.
+- More polish: section headings now use a gradient, cards get a soft purple glow on hover, and the logo tilts and glows when you hover it.
 
 ## What is new in v3 - 3D Dynamic Edition
 
@@ -46,6 +54,7 @@ Live site with GitHub Pages: https://mohiudin24.github.io/portfolio-website/
 - `index.html` - all the content and structure of the page
 - `style.css` - all the styling, 3D cube, orbs, gradient, glass cards and mobile layout
 - `script.js` - the mobile menu, footer year, typing effect, counters, scroll reveal, active nav, 3D tilt, cursor glow and particle canvas, plain JavaScript only
+- `logo.svg` - the custom logo, used in the nav, hero, favicon and footer
 - `README.md` - this file
 
 ## How it works
