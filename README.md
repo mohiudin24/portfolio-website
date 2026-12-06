@@ -6,6 +6,10 @@ A single-page personal portfolio website for Ghulam Mohiuddin, BSc (Hons) Comput
 
 **Level:** First-year beginner to intermediate. HTML, CSS and JavaScript only, no frameworks, no backend, no database. No photo is used, the site uses a custom SVG logo instead.
 
+## What is new in v5 - No sticky header
+
+- The top bar is no longer sticky. It scrolls away with the page now, so it does not stay on screen while you read.
+
 ## What is new in v4 - Logo Edition
 
 - A custom logo was made as `logo.svg`: a gradient shield in cyan, purple and pink, with a circuit-style M mark inside, on a dark circle. No photo is used anywhere.
