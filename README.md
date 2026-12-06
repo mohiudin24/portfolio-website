@@ -6,6 +6,11 @@ A single-page personal portfolio website for Ghulam Mohiuddin, BSc (Hons) Comput
 
 **Level:** First-year beginner to intermediate. HTML, CSS and JavaScript only, no frameworks, no backend, no database. No photo is used, the site uses a custom SVG logo instead.
 
+## What is new in v7 - Two new projects, location removed
+
+- Two new web projects added to the Projects section: Phishing Spotter and Cyber Security Dashboard, both in HTML, CSS and JavaScript only. The stats now say 6 projects built and 6 GitHub repos.
+- Kuala Lumpur and Malaysia were removed from the whole site, except in Education where Asia Pacific University (APU), Malaysia stays.
+
 ## What is new in v5 - No sticky header
 
 - The top bar is no longer sticky. It scrolls away with the page now, so it does not stay on screen while you read.
@@ -73,6 +78,8 @@ Live site with GitHub Pages: https://mohiudin24.github.io/portfolio-website/
 - File Integrity Checker - https://github.com/mohiudin24/file-integrity-checker
 - Networking Flashcards & Quiz - https://github.com/mohiudin24/networking-flashcards-quiz
 - Port Scanner - built and tested on localhost, GitHub repo coming soon
+- Phishing Spotter - https://github.com/mohiudin24/phishing-spotter
+- Cyber Security Dashboard - https://github.com/mohiudin24/cyber-dashboard
 
 ## What I learned building this
 
